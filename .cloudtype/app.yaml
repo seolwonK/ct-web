@@ -1,0 +1,18 @@
+# Cloudtype 앱 스펙 — ct-web (입체도시건축학회 홈페이지 디자인)
+#
+# 빌드 단계가 없는 순수 HTML/CSS/JS 정적 사이트다.
+#
+# 콘솔 배포 시 설정값:
+#   - 프리셋:        Static (정적 사이트)
+#   - 서브 디렉토리:  / (루트)
+#   - 빌드 명령어:    없음 (비워둔다)
+#   - 배포 디렉토리:  / (루트 — index.html 이 여기 있다)
+name: ct-web
+app: static
+options:
+  rootdir: /
+context:
+  git:
+    url: https://github.com/seolwonK/ct-web.git
+    branch: main
+  preset: static
